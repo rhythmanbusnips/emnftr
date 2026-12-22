@@ -1,0 +1,67 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Dependencies & Virtualenvs
+node_modules/
+frontend/node_modules/
+mobile/node_modules/
+.venv
+.venv/
+env/
+venv/
+
+# Local agent / editor workspaces
+AGENTS.md
+mobile/AGENTS.md
+.opencode/
+opencode/
+
+# Build artifacts
+dist/
+frontend/dist/
+mobile/dist/
+mobile/.expo/
+build/
+*.egg-info/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+coverage/
+.coverage
+htmlcov/
+
+# Sensitive data and encryption keys (NEVER commit)
+.env
+.env.*
+!.env.example
+data/.secret*
+data/*.key
+data/*.enc
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite*
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating System & IDE
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test runners
+.playwright/
+
+# Logs
+*.log
+data/*.log
